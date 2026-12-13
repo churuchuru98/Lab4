@@ -1,0 +1,15 @@
+/home/czimiczanga/Projekty/Lab4/Zadanie6/bin/Debug/net10.0/Zadanie6
+/home/czimiczanga/Projekty/Lab4/Zadanie6/bin/Debug/net10.0/Zadanie6.deps.json
+/home/czimiczanga/Projekty/Lab4/Zadanie6/bin/Debug/net10.0/Zadanie6.runtimeconfig.json
+/home/czimiczanga/Projekty/Lab4/Zadanie6/bin/Debug/net10.0/Zadanie6.dll
+/home/czimiczanga/Projekty/Lab4/Zadanie6/bin/Debug/net10.0/Zadanie6.pdb
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.GeneratedMSBuildEditorConfig.editorconfig
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.AssemblyInfoInputs.cache
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.AssemblyInfo.cs
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.csproj.CoreCompileInputs.cache
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.sourcelink.json
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.dll
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/refint/Zadanie6.dll
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.pdb
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/Zadanie6.genruntimeconfig.cache
+/home/czimiczanga/Projekty/Lab4/Zadanie6/obj/Debug/net10.0/ref/Zadanie6.dll
